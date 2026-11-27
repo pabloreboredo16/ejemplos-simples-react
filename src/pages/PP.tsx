@@ -34,8 +34,8 @@ export default function PP() {
               <li>Vivienda: Construir un millón de pisos, rebajar el IVA al 4 % a menores de 40 años y desalojar ocupaciones en 48 horas.</li>
               <li>Fiscalidad: Auditar el gasto público y suprimir el IRPF al SMI y al primer empleo juvenil.</li>
               <li>Infraestructuras y energía: Invertir 300.000 millones en infraestructuras y prorrogar la vida de las centrales nucleares.</li>
-              <li></li>
-              <li></li>
+              <li>Regeneración: Convocar elecciones si no se aprueban Presupuestos tras una prórroga y que los jueces elijan al CGPJ.</li>
+              <li>Inmigración y pensiones: Fijar cupos migratorios vinculados a retornos y mantener las pensiones con el IPC.</li>
             </ul>
           </div>
         </div>

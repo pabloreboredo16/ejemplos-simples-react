@@ -1,5 +1,5 @@
 import { Route, Routes, Link } from 'react-router'
-import './App.css'
+// import './App.css'
 import FA  from './pages/FA'
 import PSOE from './pages/PSOE'
 import PP from './pages/PP'
