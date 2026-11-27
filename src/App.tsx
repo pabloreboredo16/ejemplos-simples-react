@@ -9,22 +9,36 @@ function App() {
 
   return (
     <>
-    <nav className="flex justify-center gap-4">
-      <Link to="/fa">Frente Amplio</Link>
-      <Link to="/psoe">PSOE</Link>
-      <Link to="/pp">PP</Link>
-      <Link to="/vox">Vox</Link>
+    <nav className="flex justify-center gap-4 p-4">
+      <Link to="/fa" className="px-2 py-2 border rounded text-amber-600 font-medium">
+        Frente Amplio
+      </Link>
+      <Link to="/psoe" className="px-2 py-2 border rounded text-red-700 font-medium">
+        PSOE
+      </Link>
+      <Link to="/pp" className="px-2 py-2 border rounded text-sky-700 font-medium">
+        PP
+      </Link>
+      <Link to="/vox" className="px-2 py-2 border rounded text-green-700 font-medium">
+        Vox
+      </Link>
     </nav>
 
     <main>
-      
+      <h1>
+        Elecciones Generales
+      </h1>
+      <p className="mb-4!">
+        Selecciona un partido político para consultar su información y propuestas:
+      </p>
+
     </main>
 
     <Routes>
-      <Route path="/pro" element={<FA/>}/>
-      <Route path="/con" element={<PSOE/>}/>
-      <Route path="/con" element={<PP/>}/>
-      <Route path="/con" element={<Vox/>}/>
+      <Route path="/fa" element={<FA/>}/>
+      <Route path="/psoe" element={<PSOE/>}/>
+      <Route path="/pp" element={<PP/>}/>
+      <Route path="/vox" element={<Vox/>}/>
     </Routes>
     </>
   )
