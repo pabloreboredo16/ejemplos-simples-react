@@ -31,9 +31,9 @@ export default function PP() {
               Propuestas principales:
             </h3>
             <ul className="flex flex-col gap-2">
-              <li>Anotp At</li>
-              <li></li>
-              <li></li>
+              <li>Vivienda: Construir un millón de pisos, rebajar el IVA al 4 % a menores de 40 años y desalojar ocupaciones en 48 horas.</li>
+              <li>Fiscalidad: Auditar el gasto público y suprimir el IRPF al SMI y al primer empleo juvenil.</li>
+              <li>Infraestructuras y energía: Invertir 300.000 millones en infraestructuras y prorrogar la vida de las centrales nucleares.</li>
               <li></li>
               <li></li>
             </ul>
