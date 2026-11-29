@@ -1,66 +1,23 @@
+import PartidoPolitico from '../components/PartidoPolitico'
+
 export default function FA() {
   return (
-    <div className="m-6! p-4 border border-amber-600 rounded text-left">
-
-      <div className="mb-4! border-amber-600">
-        <h2 className="text-2xl font-bold text-amber-700">
-          Frente Amplio
-        </h2>
-        <p className="mb-4!">
-            Frente Amplio
-        </p>
-      </div>
-
-
-
-      <div className="grid grid-cols-3 gap-4">
-        <div className="col-span-2 ml-4! flex flex-col gap-4">
-          <div className="p-4 border border-amber-600 rounded flex gap-4">
-            <img
-              src=""
-              alt="Candidato Frente Amplio"
-              width="100"
-              height="100"
-              className="rounded border border-amber-600"
-            />
-            <h3 className="text-lg font-bold">
-              Ada Colau
-            </h3>
-          </div>
-
-
-
-          <div className="flex-1 p-4 border border-amber-600 rounded">
-            <h3 className="font-medium text-amber-700 mb-4!">
-              Propuestas principales:
-            </h3>
-            <ul className="flex flex-col gap-2">
-              <li></li>
-              <li></li>
-              <li></li>
-              <li></li>
-              <li></li>
-            </ul>
-          </div>
-        </div>
-
-
-
-        <div className="p-4 border border-amber-600 rounded">
-          <h3 className="font-medium text-amber-700 mb-4!">
-            Cartel de campaña
-          </h3>
-          <img
-            src=""
-            alt="Cartel Frente Amplio"
-            width="250"
-            height="240"
-            className="rounded border border-amber-600"
-          />
-        </div>
-
-      </div>
-
-    </div>
+    <PartidoPolitico
+      nombre="Frente Amplio"
+      descripcion="Coalición de izquierdas formada por IU, Comuns, Más Madrid y Movimiento Sumar."
+      candidato="Ada Colau"
+      imagen="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4XFWQhE5hu7q5mX1EG3WeuJ0J-oAbS_W2oSGfUbJpDw&s=10"
+      borde="border-amber-600"
+      texto="text-amber-600!"
+      textoOscuro="text-amber-700"
+      fondo="bg-amber-50"
+      propuestas={[
+        { titulo: 'Vivienda', texto: 'Crear un gran parque público de 1,5 millones de viviendas en 12 años, con alquiler público limitado a un máximo de 600 euros al mes.' },
+        { titulo: 'Empleo', texto: 'Reducir de inmediato la jornada máxima a 37,5 horas semanales y avanzar después hacia las 32 horas sin reducción salarial.' },
+        { titulo: 'Impuestos', texto: 'Limitar las herencias de los “ultrarricos” a 10 millones de euros por heredero, aplicando un tipo marginal del 100% al tramo que supere esa cifra en el Impuesto sobre Sucesiones y Donaciones.' },
+        { titulo: 'Sanidad', texto: 'Reforzar la sanidad pública mediante gestión pública directa, revisión de servicios privatizados y blindar constitucionalmente el derecho al aborto' },
+        { titulo: 'Educación', texto: 'Avanzar hacia la gratuidad educativa desde los 0 años hasta la universidad y ampliar plazas públicas.' },
+      ]}
+    />
   )
 }

@@ -1,60 +1,23 @@
+import PartidoPolitico from '../components/PartidoPolitico'
+
 export default function PSOE() {
   return (
-    <div className="m-6! p-4 border border-red-600 rounded text-left">
-
-      <div className="mb-4! border-red-600">
-        <h2 className="text-2xl font-bold text-red-700">
-          PSOE
-        </h2>
-        <p className="mb-4!">
-          Partido Socialista Obrero Español.
-        </p>
-      </div>
-
-      <div className="grid grid-cols-3 gap-4">
-        <div className="col-span-2 ml-4! flex flex-col gap-4">
-          <div className="p-4 border border-red-600 rounded flex gap-4">
-            <img
-              src=""
-              alt="Candidato PSOE"
-              width="100"
-              height="100"
-              className="rounded border border-red-600"
-            />
-            <h3 className="text-lg font-bold">
-              Pedro Sánchez
-            </h3>
-          </div>
-
-          <div className="flex-1 p-4 border border-red-600 rounded">
-            <h3 className="font-medium text-red-700 mb-4!">
-              Propuestas principales:
-            </h3>
-            <ul className="flex flex-col gap-2">
-              <li></li>
-              <li></li>
-              <li></li>
-              <li></li>
-              <li></li>
-            </ul>
-          </div>
-        </div>
-
-        <div className="p-4 border border-red-600 rounded">
-          <h3 className="font-medium text-red-700 mb-4!">
-            Cartel de campaña
-          </h3>
-          <img
-            src=""
-            alt="Cartel PSOE"
-            width="250"
-            height="240"
-            className="rounded border border-red-600"
-          />
-        </div>
-
-      </div>
-
-    </div>
+    <PartidoPolitico
+      nombre="PSOE"
+      descripcion="Partido Socialista Obrero Español. Fundado en 1879, uno de los más antiguos de España."
+      candidato="Pedro Sánchez"
+      imagen="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEnNvLbhzVVvhyTZzEBheqvv4COPabOEGbzSqolma9rg&s"
+      borde="border-red-600"
+      texto="text-red-600!"
+      textoOscuro="text-red-700"
+      fondo="bg-red-50"
+      propuestas={[
+        { titulo: 'Vivienda', texto: 'Movilizar el 1% del PIB anual para garantizar el acceso a la vivienda y crear un parque público estatal de 100.000 viviendas.' },
+        { titulo: 'Natalidad', texto: 'Crear una prestación estatal por crianza de 200 euros mensuales por cada hijo menor de edad.' },
+        { titulo: 'Empleo', texto: 'Reducir la jornada laboral máxima a 37,5 horas semanales sin reducción salarial.' },
+        { titulo: 'Pensiones', texto: 'Blindar por ley el SMI por encima del 60% del salario medio y blindar constitucionalmente la revalorización de las pensiones conforme al IPC.' },
+        { titulo: 'Impuestos', texto: 'Impulsar un impuesto mínimo global sobre las grandes fortunas y aumentar la tributación de las rentas del capital más elevadas.' },
+      ]}
+    />
   )
 }

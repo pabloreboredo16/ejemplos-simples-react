@@ -1,60 +1,23 @@
+import PartidoPolitico from '../components/PartidoPolitico'
+
 export default function Vox() {
   return (
-    <div className="m-6! p-4 border border-green-600 rounded text-left">
-
-      <div className="mb-4! border-green-600">
-        <h2 className="text-2xl font-bold text-green-700">
-          Vox
-        </h2>
-        <p className="mb-4!">
-          Formación política Vox.
-        </p>
-      </div>
-
-      <div className="grid grid-cols-3 gap-4">
-        <div className="col-span-2 ml-4! flex flex-col gap-4">
-          <div className="p-4 border border-green-600 rounded flex gap-4">
-            <img
-              src=""
-              alt="Candidato Vox"
-              width="100"
-              height="100"
-              className="rounded border border-green-600"
-            />
-            <h3 className="text-lg font-bold">
-              Santiago Abascal
-            </h3>
-          </div>
-
-          <div className="flex-1 p-4 border border-green-600 rounded">
-            <h3 className="font-medium text-green-700 mb-4!">
-              Propuestas principales:
-            </h3>
-            <ul className="flex flex-col gap-2">
-              <li></li>
-              <li></li>
-              <li></li>
-              <li></li>
-              <li></li>
-            </ul>
-          </div>
-        </div>
-
-        <div className="p-4 border border-green-600 rounded">
-          <h3 className="font-medium text-green-700 mb-4!">
-            Cartel de campaña
-          </h3>
-          <img
-            src=""
-            alt="Cartel Vox"
-            width="250"
-            height="240"
-            className="rounded border border-green-600"
-          />
-        </div>
-
-      </div>
-
-    </div>
+    <PartidoPolitico
+      nombre="Vox"
+      descripcion="Partido de derecha nacional, fundado en 2013."
+      candidato="Santiago Abascal"
+      imagen="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI2HvSeqZ12z4iscohtnKy9f-kPi07mTPMjKTp5lYzyg&s=10"
+      borde="border-green-600"
+      texto="text-green-600!"
+      textoOscuro="text-green-700"
+      fondo="bg-green-50"
+      propuestas={[
+        { titulo: 'Inmigración', texto: 'Prohibir las regularizaciones masivas, suprimir el arraigo y las vías rápidas a la nacionalidad, endurecer los requisitos de nacionalización y revisar concesiones consideradas fraudulentas.' },
+        { titulo: 'Servicios sociales', texto: 'Aplicar la “prioridad nacional”: acceso preferente de españoles a vivienda pública, guarderías, bonos de comedor y transporte, ayudas y servicios sociales.' },
+        { titulo: 'Impuestos', texto: 'Rebajar el IRPF, el IVA y el Impuesto de Sociedades; establecer cuota cero para autónomos con ingresos inferiores al SMI y una cuota progresiva desde 50 euros para el resto.' },
+        { titulo: 'Vivienda', texto: 'Derogar la Ley de Vivienda, desalojar la okupación en menos de 24 horas y tipificar la inquiokupación como estafa.' },
+        { titulo: 'Energía', texto: 'Recuperar el plan nuclear, derogar el calendario de cierre de centrales, reducir los impuestos de la luz y revertir normativas vinculadas al Pacto Verde y la Agenda 2030.' },
+      ]}
+    />
   )
 }
