@@ -9,7 +9,7 @@ export default function Vox() {
       imagen="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI2HvSeqZ12z4iscohtnKy9f-kPi07mTPMjKTp5lYzyg&s=10"
       borde="border-green-600"
       texto="text-green-600!"
-      textoOscuro="text-green-700"
+      textoOscuro="text-green-800"
       fondo="bg-green-50"
       propuestas={[
         { titulo: 'Inmigración', texto: 'Prohibir las regularizaciones masivas, suprimir el arraigo y las vías rápidas a la nacionalidad, endurecer los requisitos de nacionalización y revisar concesiones consideradas fraudulentas.' },

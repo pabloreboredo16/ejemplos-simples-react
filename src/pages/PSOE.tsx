@@ -9,7 +9,7 @@ export default function PSOE() {
       imagen="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEnNvLbhzVVvhyTZzEBheqvv4COPabOEGbzSqolma9rg&s"
       borde="border-red-600"
       texto="text-red-600!"
-      textoOscuro="text-red-700"
+      textoOscuro="text-red-800"
       fondo="bg-red-50"
       propuestas={[
         { titulo: 'Vivienda', texto: 'Movilizar el 1% del PIB anual para garantizar el acceso a la vivienda y crear un parque público estatal de 100.000 viviendas.' },

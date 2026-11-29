@@ -9,7 +9,7 @@ export default function PP() {
       imagen="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeAE77a1-Q0Dz18SlciT4Df5RCGXwUh6ADbDmDTcUncQ&s=10"
       borde="border-sky-600"
       texto="text-sky-600!"
-      textoOscuro="text-sky-700"
+      textoOscuro="text-sky-800"
       fondo="bg-sky-50"
       propuestas={[
         { titulo: 'Inmigración', texto: 'Identificar en un máximo de siete días a quienes crucen ilegalmente la frontera, agilizar sus devoluciones y establecer visados con cupos anuales por sectores.' },
