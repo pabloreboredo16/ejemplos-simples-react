@@ -24,7 +24,12 @@ function MiComponente() {
   return (
     <div>
       <p>Contador: {contador}</p>
-      <button onClick={handleIncrementar}>Incrementar</button>
+      <button
+        onClick={handleIncrementar}
+        className="mt-2 px-2 py-1 bg-blue-600 text-white rounded-lg hover:bg-blue-700"
+      >
+        Incrementar
+      </button>
     </div>
   );
 }
