@@ -19,6 +19,7 @@ import Ejemplo15 from './pages/Ejemplo15'
 import Ejemplo16 from './pages/Ejemplo16'
 import Ejemplo17 from './pages/Ejemplo17'
 import Ejemplo18 from './pages/Ejemplo18'
+import DetectorInactividad from "./components/DetectorInactividad";
 
 function App2() {
 
@@ -45,6 +46,7 @@ function App2() {
       <Link to="/ej16" className="px-3 py-1 border rounded hover:bg-blue-100">Ejemplo16</Link>
       <Link to="/ej17" className="px-3 py-1 border rounded hover:bg-blue-100">Ejemplo17</Link>
       <Link to="/ej18" className="px-3 py-1 border rounded hover:bg-blue-100">Ejemplo18</Link>
+      <Link to="/inactividad" className="px-3 py-1 border rounded hover:bg-blue-50">Inactividad</Link>
       
     </nav>
 
@@ -75,6 +77,7 @@ function App2() {
       <Route path="/ej16" element={<Ejemplo16/>} />
       <Route path="/ej17" element={<Ejemplo17/>} />
       <Route path="/ej18" element={<Ejemplo18/>} />
+      <Route path="/inactividad" element={<DetectorInactividad />} />
 
     </Routes>
     </>
