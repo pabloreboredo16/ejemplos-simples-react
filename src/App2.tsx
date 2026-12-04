@@ -52,7 +52,7 @@ function App2() {
 
     <main>
       <h1 className='text-blue-700!'>
-        Bienvendo
+        Bienvenido
       </h1>
     </main>
 
