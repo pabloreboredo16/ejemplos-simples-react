@@ -14,13 +14,9 @@ export default function DetectorInactividad() {
       }, 5000);
     }
 
-    // Iniciamos la cuenta atrás al montar el componente
     reiniciarTemporizador();
-
-    // Escuchamos el movimiento del ratón
     window.addEventListener("mousemove", reiniciarTemporizador);
 
-    // Limpieza al desmontar el componente
     return () => {
       clearTimeout(temporizador);
       window.removeEventListener("mousemove", reiniciarTemporizador);
