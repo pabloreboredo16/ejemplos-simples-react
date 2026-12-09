@@ -37,7 +37,7 @@ function App2() {
       <Link to="/ejemplos/ej07" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo07</Link>
       <Link to="/ejemplos/ej08" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo08</Link>
       <Link to="/ejemplos/ej09" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo09</Link>
-      <Link to="/ejemplos/ejer09" className="px-2 py-1 border bg-green-100 border-green-400 text-green-800 rounded hover:bg-green-200">Ejercicio09</Link>
+      <Link to="/ejemplos/ejer09" className="px-2 py-1 border bg-amber-100 border-amber-400 text-amber-800 rounded hover:bg-amber-200">Ejercicio09</Link>
       <Link to="/ejemplos/ej10" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo10</Link>
       <Link to="/ejemplos/ej11" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo11</Link>
       <Link to="/ejemplos/ej12" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo12</Link>
@@ -47,8 +47,8 @@ function App2() {
       <Link to="/ejemplos/ej16" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo16</Link>
       <Link to="/ejemplos/ej17" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo17</Link>
       <Link to="/ejemplos/ej18" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo18</Link>
-      <Link to="/ejemplos/inactividad" className="px-2 py-1 border  bg-green-100 border-green-400 text-green-800 rounded hover:bg-green-200">Inactividad</Link>
-      <Link to="/ejemplos/conexion" className="px-2 py-1 border  bg-green-100 border-green-400 text-green-800 rounded hover:bg-green-200">Conexion</Link>
+      <Link to="/ejemplos/inactividad" className="px-2 py-1 border  bg-amber-100 border-amber-400 text-amber-800 rounded hover:bg-amber-200">Inactividad</Link>
+      <Link to="/ejemplos/conexion" className="px-2 py-1 border  bg-amber-100 border-amber-400 text-amber-800 rounded hover:bg-amber-200">Conexion</Link>
     </nav>
 
     <main>
