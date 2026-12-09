@@ -35,6 +35,7 @@ export default function Ejemplo12() {
 
     return (
         <>
+            <h2>Lista con POKEAPI</h2>
             <ul>
                 {pokemons.map(pokemon => <li key={pokemon.name}>{pokemon.name}</li>)}
             </ul>

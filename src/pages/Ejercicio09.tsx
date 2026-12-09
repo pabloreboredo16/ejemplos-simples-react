@@ -23,7 +23,7 @@ function ConversorTemperatura({celsius=30}: Props) {
 export default function Eje09_ejercicio() {
   return (
     <div>
-      <h2>conversor de temperatura</h2>
+      <h2>Conversor de temperatura</h2>
 
       <ConversorTemperatura />
       <ConversorTemperatura celsius={0} />
