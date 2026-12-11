@@ -38,7 +38,7 @@ function App2() {
       <Link to="/ejemplos/ej07" className="px-2 py-1 border rounded">Ejemplo07</Link>
       <Link to="/ejemplos/ej08" className="px-2 py-1 border rounded">Ejemplo08</Link>
       <Link to="/ejemplos/ej09" className="px-2 py-1 border rounded">Ejemplo09</Link>
-      <Link to="/ejemplos/ejer09" className="px-2 py-1 border bg-purple-100 border-purple-400 text-purple-800 rounded hover:bg-purple-200">Temperatura</Link>
+      <Link to="/ejemplos/temp" className="px-2 py-1 border bg-purple-100 border-purple-400 text-purple-800 rounded hover:bg-purple-200">Temperatura</Link>
       <Link to="/ejemplos/ej10" className="px-2 py-1 border rounded">Ejemplo10</Link>
       <Link to="/ejemplos/ej11" className="px-2 py-1 border rounded">Ejemplo11</Link>
       <Link to="/ejemplos/ej12" className="px-2 py-1 border rounded">Ejemplo12</Link>
@@ -69,7 +69,7 @@ function App2() {
       <Route path="/ej07" element={<Ejemplo07/>} />
       <Route path="/ej08" element={<Ejemplo08/>} />
       <Route path="/ej09" element={<Ejemplo09/>} />
-      <Route path="/ejer09" element={<Ejercicio09/>} />
+      <Route path="/temp" element={<Ejercicio09/>} />
       <Route path="/ej10" element={<Ejemplo10/>} />
       <Route path="/ej11" element={<Ejemplo11/>} />
       <Route path="/ej12" element={<Ejemplo12/>} />
