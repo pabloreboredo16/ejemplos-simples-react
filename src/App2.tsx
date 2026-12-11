@@ -38,7 +38,7 @@ function App2() {
       <Link to="/ejemplos/ej07" className="px-2 py-1 border rounded">Ejemplo07</Link>
       <Link to="/ejemplos/ej08" className="px-2 py-1 border rounded">Ejemplo08</Link>
       <Link to="/ejemplos/ej09" className="px-2 py-1 border rounded">Ejemplo09</Link>
-      <Link to="/ejemplos/ejer09" className="px-2 py-1 border bg-purple-100 border-purple-400 text-purple-800 rounded hover:bg-purple-200">Ejercicio09</Link>
+      <Link to="/ejemplos/ejer09" className="px-2 py-1 border bg-purple-100 border-purple-400 text-purple-800 rounded hover:bg-purple-200">Temperatura</Link>
       <Link to="/ejemplos/ej10" className="px-2 py-1 border rounded">Ejemplo10</Link>
       <Link to="/ejemplos/ej11" className="px-2 py-1 border rounded">Ejemplo11</Link>
       <Link to="/ejemplos/ej12" className="px-2 py-1 border rounded">Ejemplo12</Link>
