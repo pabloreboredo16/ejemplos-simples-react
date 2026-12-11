@@ -21,6 +21,7 @@ import Ejemplo17 from './pages/Ejemplo17'
 import Ejemplo18 from './pages/Ejemplo18'
 import DetectorInactividad from "./components/DetectorInactividad";
 import Conexion from "./components/Conexion";
+import Cine from "./pages/Cine";
 
 function App2() {
 
@@ -28,27 +29,28 @@ function App2() {
     <>
     <nav className="flex flex-wrap justify-center gap-3 p-4">
       <Link to="/" className="px-2 py-1 border bg-blue-100 border-blue-400 text-blue-800 rounded hover:bg-blue-200">← Inicio</Link>
-      <Link to="/ejemplos/ej01" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo01</Link>
-      <Link to="/ejemplos/ej02" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo02</Link>
-      <Link to="/ejemplos/ej03" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo03</Link>
-      <Link to="/ejemplos/ej04" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo04</Link>
-      <Link to="/ejemplos/ej05" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo05</Link>
-      <Link to="/ejemplos/ej06" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo06</Link>
-      <Link to="/ejemplos/ej07" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo07</Link>
-      <Link to="/ejemplos/ej08" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo08</Link>
-      <Link to="/ejemplos/ej09" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo09</Link>
-      <Link to="/ejemplos/ejer09" className="px-2 py-1 border bg-amber-100 border-amber-400 text-amber-800 rounded hover:bg-amber-200">Ejercicio09</Link>
-      <Link to="/ejemplos/ej10" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo10</Link>
-      <Link to="/ejemplos/ej11" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo11</Link>
-      <Link to="/ejemplos/ej12" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo12</Link>
-      <Link to="/ejemplos/ej13" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo13</Link>
-      <Link to="/ejemplos/ej14" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo14</Link>
-      <Link to="/ejemplos/ej15/33" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo15</Link>
-      <Link to="/ejemplos/ej16" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo16</Link>
-      <Link to="/ejemplos/ej17" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo17</Link>
-      <Link to="/ejemplos/ej18" className="px-2 py-1 border rounded hover:bg-blue-100">Ejemplo18</Link>
-      <Link to="/ejemplos/inactividad" className="px-2 py-1 border  bg-amber-100 border-amber-400 text-amber-800 rounded hover:bg-amber-200">Inactividad</Link>
-      <Link to="/ejemplos/conexion" className="px-2 py-1 border  bg-amber-100 border-amber-400 text-amber-800 rounded hover:bg-amber-200">Conexion</Link>
+      <Link to="/ejemplos/ej01" className="px-2 py-1 border rounded">Ejemplo01</Link>
+      <Link to="/ejemplos/ej02" className="px-2 py-1 border rounded">Ejemplo02</Link>
+      <Link to="/ejemplos/ej03" className="px-2 py-1 border rounded">Ejemplo03</Link>
+      <Link to="/ejemplos/ej04" className="px-2 py-1 border rounded">Ejemplo04</Link>
+      <Link to="/ejemplos/ej05" className="px-2 py-1 border rounded">Ejemplo05</Link>
+      <Link to="/ejemplos/ej06" className="px-2 py-1 border rounded">Ejemplo06</Link>
+      <Link to="/ejemplos/ej07" className="px-2 py-1 border rounded">Ejemplo07</Link>
+      <Link to="/ejemplos/ej08" className="px-2 py-1 border rounded">Ejemplo08</Link>
+      <Link to="/ejemplos/ej09" className="px-2 py-1 border rounded">Ejemplo09</Link>
+      <Link to="/ejemplos/ejer09" className="px-2 py-1 border bg-purple-100 border-purple-400 text-purple-800 rounded hover:bg-purple-200">Ejercicio09</Link>
+      <Link to="/ejemplos/ej10" className="px-2 py-1 border rounded">Ejemplo10</Link>
+      <Link to="/ejemplos/ej11" className="px-2 py-1 border rounded">Ejemplo11</Link>
+      <Link to="/ejemplos/ej12" className="px-2 py-1 border rounded">Ejemplo12</Link>
+      <Link to="/ejemplos/ej13" className="px-2 py-1 border rounded">Ejemplo13</Link>
+      <Link to="/ejemplos/ej14" className="px-2 py-1 border rounded">Ejemplo14</Link>
+      <Link to="/ejemplos/ej15/33" className="px-2 py-1 border rounded">Ejemplo15</Link>
+      <Link to="/ejemplos/ej16" className="px-2 py-1 border rounded">Ejemplo16</Link>
+      <Link to="/ejemplos/ej17" className="px-2 py-1 border rounded">Ejemplo17</Link>
+      <Link to="/ejemplos/ej18" className="px-2 py-1 border rounded">Ejemplo18</Link>
+      <Link to="/ejemplos/inactividad" className="px-2 py-1 border  bg-purple-100 border-purple-400 text-purple-800 rounded hover:bg-purple-200">Inactividad</Link>
+      <Link to="/ejemplos/conexion" className="px-2 py-1 border  bg-purple-100 border-purple-400 text-purple-800 rounded hover:bg-purple-200">Conexion</Link>
+      <Link to="/ejemplos/cine" className="px-2 py-1 border  bg-purple-100 border-purple-400 text-purple-800 rounded hover:bg-purple-200">Cine</Link>
     </nav>
 
     <main>
@@ -79,6 +81,7 @@ function App2() {
       <Route path="/ej18" element={<Ejemplo18/>} />
       <Route path="/inactividad" element={<DetectorInactividad />} />
       <Route path="/conexion" element={<Conexion />} />
+      <Route path="/cine" element={<Cine />} />
       <Route path="/*" element={<p>Pagina no encontrada</p> } />
     </Routes>
     </>
